@@ -1,0 +1,131 @@
+.help-container {
+  width: 100%;
+  padding: 10px 14px 10px 30px;
+  box-sizing: border-box;
+  background: #f1f3f4;
+}
+
+.help-card.MuiPaper-root {
+  width: 100%;
+  min-height: 722px;
+  padding: 38px 60px;
+  box-sizing: border-box;
+  border: 2px solid #4ecdc4;
+  border-top: 5px solid #4ecdc4;
+  border-radius: 30px;
+  background: #fafaff;
+}
+
+.help-main-title.MuiTypography-root {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 35px;
+}
+
+.help-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.help-section-heading .MuiSvgIcon-root {
+  font-size: 23px;
+  color: #4ecdc4;
+}
+
+.help-section-heading .MuiTypography-root {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.faq-item {
+  width: 933px;
+height: 111px;
+border-radius: 15px;
+ padding: 22px 24px;
+  box-sizing: border-box;
+  border: 1px solid #4ecdc4;
+  border-radius: 15px;
+  background: #f1f3f4;
+}
+
+.faq-question.MuiTypography-root {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 14px;
+}
+
+.faq-answer.MuiTypography-root {
+    width: 797px;
+height: 34px;
+
+  font-size: 14px;
+  font-weight: 400;
+  color: #111;
+  line-height: 1.4;
+}
+
+.contact-support-section {
+  margin-top: 58px;
+}
+
+.contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.contact-heading .MuiSvgIcon-root {
+  font-size: 22px;
+  color: #4ecdc4;
+}
+
+.contact-heading .MuiTypography-root {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+}
+
+.contact-description.MuiTypography-root {
+  width: 850px;
+  height: 55px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #111;
+  line-height: 1.4;
+}
+
+
+
+
+@media (max-width: 700px) {
+  .help-container {
+    padding: 15px 10px;
+  }
+
+  .help-card.MuiPaper-root {
+    padding: 25px 20px;
+    min-height: 722px;
+    height: auto;
+  }
+
+  .faq-item {
+    padding: 18px;
+  }
+
+  .help-main-title.MuiTypography-root {
+    margin-bottom: 25px;
+    
+  }
+}

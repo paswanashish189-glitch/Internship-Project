@@ -1,0 +1,168 @@
+
+.notification-container {
+  width: 100%;
+  padding: 36px 35px;
+  box-sizing: border-box;
+  background: #f1f3f4;
+}
+
+.notification-card.MuiPaper-root {
+  width: 1044px;
+  height: 722px;
+  min-height: 722px;
+  padding: 43px 46px;
+  box-sizing: border-box;
+  border: 2px solid #4ecdc4;
+  border-radius: 30px;
+  border-top: 5px solid #4ecdc4;
+  background: #fafaff;
+}
+
+.notification-main-title.MuiTypography-root {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 40px;
+}
+
+.notification-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.notification-section-heading .MuiSvgIcon-root {
+  color: #4ecdc4;
+  font-size: 22px;
+}
+
+.notification-section-heading .MuiTypography-root {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+}
+
+.notification-description.MuiTypography-root {
+  font-size: 16px;
+  color: #111;
+  margin-bottom: 27px;
+}
+
+.notification-option {
+  width: 430px;
+  height: 170px;
+  padding: 22px 28px;
+  box-sizing: border-box;
+  border: 1px solid #4ecdc4;
+  border-radius: 15px;
+  background: #f1f3f4;
+}
+
+.notification-option-icon.MuiSvgIcon-root {
+  display: block;
+  font-size: 23px;
+  color: #4ecdc4;
+  margin-bottom: 14px;
+}
+
+.notification-option-title.MuiTypography-root {
+  font-size: 16px;
+  color: #111;
+  margin-bottom: 7px;
+}
+
+.notification-option-description.MuiTypography-root {
+  font-size: 12px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.notification-checkbox {
+  margin-left: -5px !important;
+}
+
+.notification-checkbox .MuiCheckbox-root {
+  color: #4ecdc4;
+  padding: 5px;
+}
+
+.notification-checkbox .MuiCheckbox-root.Mui-checked {
+  color: #4ecdc4;
+}
+
+.notification-checkbox .MuiFormControlLabel-label {
+  font-size: 14px;
+  color: #111;
+}
+
+.recent-activity-section {
+  margin-top: 45px;
+}
+
+.recent-activity-card {
+  width: 892px;
+ height: 180px;
+ border-radius: 15px;
+  padding: 30px;
+  box-sizing: border-box;
+  border: 1px solid #4ecdc4;
+  background: #f1f3f4;
+}
+
+.activity-icon {
+  display: block;
+  font-size: 21px;
+  color: #4ecdc4;
+  margin-bottom: 10px;
+}
+
+.activity-title.MuiTypography-root {
+  font-size: 16px;
+  color: #111;
+  margin-bottom: 4px;
+}
+
+.activity-description.MuiTypography-root {
+  font-size: 12px;
+  color: #222;
+  margin-bottom: 7px;
+}
+
+.activity-date.MuiTypography-root {
+  font-size: 12px;
+  color: #222;
+}
+
+@media (max-width: 1100px) {
+  .notification-card.MuiPaper-root {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .notification-container {
+    padding: 20px 12px;
+  }
+
+  .notification-card.MuiPaper-root {
+    height: auto;
+    min-height: 722px;
+    padding: 25px 20px;
+  }
+}
+
+
+/* Recent Activity Checkbox */
+.recent-activity-card .MuiCheckbox-root {
+  color: #4ecdc4;
+  padding: 0px;
+}
+
+.recent-activity-card .MuiCheckbox-root.Mui-checked {
+  color: #4ecdc4;
+}
+
+.recent-activity-card .MuiCheckbox-root:hover {
+  background-color: rgba(78, 205, 196, 0.08);
+}

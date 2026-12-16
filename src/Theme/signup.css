@@ -1,0 +1,182 @@
+
+  .Signup-page {
+    width: 615px;
+    height: 750px;
+    border: 1px solid rgb(232, 226, 226);
+    margin-left: 400px;
+    margin-top: 50px;
+    border-radius: 20px;
+    border-top: 5px solid #4ECDC4;
+    box-shadow: 5px skyblue #4ECDC4;
+  }
+
+  .signup-hed {
+    margin-left: 30px;
+    margin-top: 20px;
+    font-size: 36px;
+  }
+
+  .signup-para {
+    margin-left: 30px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-size: 16px;
+  }
+
+
+
+
+  .input1 {
+    width: 250px;
+    height: 56px;
+    padding-left: 10px;
+    border-radius: 15px;
+    border: 1px solid #4ECDC4;
+    outline: none;
+    background-color: #F1F3F4;
+  }
+
+  ::placeholder {
+    color: black;
+  }
+
+
+  /* First Name + Last Name */
+
+  .row {
+    display: flex;
+    gap: 10px;
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+  }
+
+  .row .input-group {
+    width: 250px;
+  }
+
+  .row .input-group + .input-group {
+    margin-left: 15px;
+  }
+
+  .label {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+
+
+  .input-email {
+    width: 515px;
+    height: 56px;
+    border-radius: 15px;
+    border-width: 1px;
+  }
+
+  .email-row {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .email-row .input-group {
+    width: 100%;
+    margin-left: 30px;
+  }
+
+  .email-row .input1 {
+    width: 515px;
+    height: 56px;
+    border-radius: 15px;
+    border-width: 1px;
+  }
+
+
+
+
+  h1,
+  p,
+  .row,
+  .email-row {
+    box-sizing: border-box;
+  }
+
+
+
+  .row2 {
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+  }
+
+  .row2 .input-group {
+    width: 250px;
+  }
+
+  .row2 .input-group + .input-group {
+    margin-left: 15px;
+  }
+
+  .row2 .input1 {
+    width: 250px;
+  }
+
+
+
+  .password-info {
+    width: 220px;
+    margin-left: 30px;
+    margin-top: 5px;
+    line-height: 20px;
+  }
+
+
+  .checkbox {
+    margin-left: 30px;
+    margin-top: 20px;
+    border: 1px solid #4ECDC4;
+    width: 13px;
+    height: 13px;
+  }
+
+
+
+
+  button {
+    width: 491px;
+    height: 56px;
+    border-radius: 15px;
+    border: 1px solid #4ECDC4;
+    background-color: #4ECDC4;
+    margin-left: 30px;
+    margin-top: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color:white;
+    display: block;
+  }
+
+
+
+
+  .signin-text {
+    margin-left: 30px;
+    margin-top: 20px;
+  }
+
+
+
+
+  .signin-text a {
+    text-decoration: none;
+    color: #4ECDC4;
+    cursor: pointer;
+  }
+
+  .signin-text a:hover {
+    text-decoration: none;
+    color: #4ECDC4;
+  }
+

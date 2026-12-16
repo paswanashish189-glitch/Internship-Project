@@ -1,0 +1,113 @@
+
+    .sidebar {
+    width: 300px;
+    height: 1024px;
+
+    min-height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #4ecdc4;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    }
+
+    .sidebar-user {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border-bottom: 1px solid #4ecdc4;
+    }
+
+    .user-avatar.MuiAvatar-root {
+    width: 50px;
+    height: 50px;
+
+
+    border-radius: 15px;
+
+    background: #102e70;
+    font-size: 14px;
+    font-weight: bold;
+    }
+
+    .user-name.MuiTypography-root {
+    font-size: 12px;
+    font-weight: bold;
+    }
+
+    .user-email.MuiTypography-root {
+    font-size: 11px;
+    margin-top: 4px;
+    }
+
+    .sidebar-heading.MuiTypography-root {
+    font-size: 11px;
+    margin: 22px 12px 8px;
+    color: #111;
+    font-weight: bold;
+    }
+
+    .sidebar-list {
+    padding: 0 18px !important;
+    }
+
+    .sidebar-item.MuiListItemButton-root {
+    min-height: 42px;
+    margin-bottom: 5px;
+    border-radius: 11px;
+    padding: 8px 20px;
+    font-size: 16px;
+    color: #111;
+    }
+
+
+    .sidebar-item .MuiListItemText-primary {
+    font-size: 11px;
+    }
+
+    .sidebar-item.active {
+    width: 233px;
+    height: 50px;
+    font-size: 16px;
+
+    border-radius: 15px;
+
+    background: #f0f2f3;
+    border: 1px solid #4ecdc4;
+    }
+
+
+
+    .sidebar-bottom {
+    margin-top: auto;
+    margin-bottom: 35px;
+    }
+.help-support.MuiListItemButton-root {
+  margin-left: 15px !important;
+  width: 233px !important;
+  min-width: 233px !important;
+  padding-left: 20px !important;
+}
+
+.sign-out.MuiListItemButton-root {
+  margin-left: 15px !important;
+  width: calc(100% - 15px) !important;
+  padding-left: 20px !important;
+}
+/* Remove sidebar hover effect */
+.sidebar-item.MuiListItemButton-root:hover {
+  background-color: transparent !important;
+}
+
+/* Keep active item styling */
+.sidebar-item.MuiListItemButton-root.active {
+  background-color: #f0f2f3 !important;
+  border: 1px solid #4ecdc4;
+}
+
+/* Remove click focus background */
+.sidebar-item.MuiListItemButton-root:focus {
+  background-color: transparent;
+}

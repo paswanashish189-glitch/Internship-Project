@@ -1,0 +1,226 @@
+
+.security-container {
+  width: 100%;
+  padding: 25px 24px;
+  box-sizing: border-box;
+  background: #f1f3f4;
+}
+
+.security-card.MuiPaper-root {
+  width: 1044px;
+  height: 815px;
+  min-height: 677px;
+  padding: 30px 48px;
+  box-sizing: border-box;
+  border: 2px solid #4ecdc4;
+  border-radius: 30px;
+  background: #ffffff;
+  border-top: 5px solid #40bdb5;
+}
+
+/* Main Heading */
+
+.security-title.MuiTypography-root {
+  font-size: 20px;
+  width: 170px;
+height: 24px;
+font-weight: 700;
+
+  color: #111111;
+  margin-bottom: 30px;
+}
+
+/* Section Heading */
+
+.security-section-title.MuiTypography-root {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111111;
+  margin-bottom: 17px;
+}
+
+/* Description */
+
+.security-description.MuiTypography-root {
+  width: 605px;
+  height: 19px;
+    font-size: 16px;
+  color: #222222;
+  margin-bottom: 32px;
+}
+
+/* Form Labels */
+
+.security-label.MuiTypography-root {
+  font-size: 12px;
+  color: #111111;
+  margin-bottom: 7px;
+  margin-top: 10px;
+}
+
+/* Input Fields */
+
+.security-input .MuiOutlinedInput-root {
+  height: 42px;
+  border-radius: 14px;
+  background: #f1f3f4;
+  font-size: 12px;
+  width: 450px;
+height: 50px;
+margin-top: 10px;
+
+
+
+}
+
+
+.security-input .MuiOutlinedInput-notchedOutline {
+  border: none;
+}
+
+
+
+/* Confirm New Password Width and Height */
+
+.confirmPassword-field {
+  width: 937px;
+  height: 50px;
+  grid-column: 1 / -1;
+}
+
+.confirmPassword-field .security-input {
+  width: 100%;
+}
+
+.confirmPassword-field .security-input .MuiOutlinedInput-root {
+  width: 100%;
+  height: 50px;
+  box-sizing: border-box;
+}
+
+.security-input .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border: 1px solid #4ecdc4;
+}
+
+.security-input .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border: 1px solid #4ecdc4;
+}
+
+.security-input .MuiInputBase-input {
+  padding: 12px 24px;
+}
+
+.security-input .MuiFormHelperText-root {
+  margin-left: 5px;
+  font-size: 10px;
+}
+
+/* Form Spacing */
+
+.security-form {
+  margin-top: 0;
+}
+
+/* Buttons */
+
+.security-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+  margin-top: 80px;
+}
+
+.security-clear-btn.MuiButton-root {
+  width:100px;
+  height: 56px;
+  border: 1px solid #4ecdc4;
+  border-radius: 13px;
+  color: #444444;
+  background: #f1f3f4;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.security-update-btn.MuiButton-root {
+  width:200px;
+  height: 56px;
+  border-radius: 13px;
+  background: #4ecdc4;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: none;
+  box-shadow: none;
+}
+
+.security-update-btn.MuiButton-root:hover {
+  background: #40bdb5;
+  box-shadow: none;
+}
+
+/* Success Message */
+
+.security-success.MuiTypography-root {
+  color: #269b65;
+  font-size: 13px;
+  text-align: right;
+  margin-top: 8px;
+}
+
+/* Divider */
+
+.security-divider {
+  width: 100%;
+  height: 1px;
+  background: #b9eeeb;
+  margin-top: 25px;
+  margin-bottom: 23px;
+}
+
+/* Security Information */
+
+.security-info-title.MuiTypography-root {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  margin-bottom: 30px;
+}
+
+.security-info-box {
+ width: 300px;
+height: 150px;
+border-radius: 15px;
+  box-sizing: border-box;
+  padding: 17px 23px;
+  border: 1px solid #4ecdc4;
+  background: #f1f3f4;
+}
+
+.security-icon {
+  display: block;
+  color: #4ecdc4;
+  font-size: 25px;
+  line-height: 25px;
+  margin-bottom: 17px;
+}
+
+.security-info-heading.MuiTypography-root {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 9px;
+}
+
+.security-info-text.MuiTypography-root {
+  font-size: 11px;
+  color: #222222;
+}
+
+/* Placeholder Color Black */
+
+.security-input .MuiInputBase-input::placeholder {
+  color: #000000;
+  opacity: 1;
+}

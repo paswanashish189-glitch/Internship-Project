@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+.dashboard-container {
+  width: 1440px;
+ height: 1024px;
+ display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f0f2f3;
+  font-family: Arial, sans-serif;
+}
+
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-content {
+  padding: 33px 17px;
+}
+
+.welcome-card {
+  width: 1044px;
+ height: 596px;
+ border-radius: 30px;
+  width: 100%;
+  min-height: 402px;
+  padding: 24px 38px;
+  background: #ffffff;
+  border: 1px solid #b8eeee;
+  border-top: 3px solid #4ecdc4;
+  box-shadow: 0 1px 5px #4ecdc44d;
+}
+.welcome-title.MuiTypography-root {
+  width: 300px;
+  height: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 14px;
+  margin-left: 30px;
+  color: #111;
+}
+.welcome-description.MuiTypography-root {
+  width: 866px;
+  height: 19px;
+  font-weight: 400px;
+  color: #222;
+  margin-left: 30px;
+}
+
+
+
+.action-grid {
+  margin-bottom: 28px;
+}
+
+.action-card {
+  width: 200px;
+  height: 150px;
+  margin-top: 40px;
+  margin-left: 5px;
+  padding: 15px 13px;
+  background: #f0f2f3;
+  border: 1px solid #4ecdc4;
+  border-radius: 12px;
+  margin-left: 30px;
+}
+
+.action-title.MuiTypography-root {
+  width: 70.66666412353516px;
+height: 27px;
+font-size: 16px;
+font-weight: 500px;
+margin-left: 10px;
+
+
+}
+
+.action-description.MuiTypography-root {
+  width: 160px;
+height: 51px;
+font-family: Inter;
+font-weight: 400px;
+font-style: Regular;
+font-size: 12px;
+margin-top: 6px;
+margin-left: 10px;
+
+
+
+}
+
+.action-progress.MuiLinearProgress-root {
+  background: transparent;
+}
+
+.action-progress .MuiLinearProgress-bar {
+  background: #102b68;
+  border-radius: 5px;
+  width: 146px;
+height: 6px;
+border-radius: 20px;
+margin-left: 10px;
+
+
+
+}
+
+/* Quick Actions */
+
+.quick-heading.MuiTypography-root {
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  width: 108px;
+ height: 19px;
+ font-family: Inter;
+font-weight: 600px;
+font-style: Semi Bold;
+font-size: 16px;
+margin-left: 30px;
+
+
+
+
+}
+
+.quick-action-card {
+  width: 430px;
+ height: 120px;
+ margin-left: 40px;
+ margin-top: 20px;
+ border-radius: 15px;
+  background: #f0f2f3;
+  border: 1px solid #4ecdc4;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.quick-action-title.MuiTypography-root {
+  width: auto;
+  height: auto;
+  font-size: 16px;
+  margin-bottom: 8px;
+  white-space: nowrap;
+}
+
+.quick-action-description.MuiTypography-root {
+  font-size: 9px;
+  width: 211px;
+height: 23px;
+font-family: Inter;
+font-weight: 400px;
+font-style: Regular;
+font-size: 12px;
+text-align: center
+
+;
+
+}

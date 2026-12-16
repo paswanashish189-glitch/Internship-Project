@@ -1,0 +1,155 @@
+
+.Signin-page {
+  width: 615px;
+  height: 750px;
+  border-radius: 30px;
+  border: 1px solid #b6b9bad8;
+  margin-left: 350px;
+  margin-top: 50px;
+  border-top: 5px solid #4ECDC4;
+  box-shadow: 0 0 8px rgba(78, 205, 196, 0.35);
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.Signin-page .signin-hed {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 32px;
+}
+
+.Signin-page .signin-p {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+
+.Signin-page .card {
+  width: 491px;
+  margin-left: 50px;
+  margin-top: 40px;
+  padding: 0;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box;
+}
+
+
+.Signin-page .card .input-group {
+  all: unset;
+  width: 491px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.Signin-page .card .input-group + .input-group {
+  margin-top: 30px;
+}
+
+.Signin-page .card .label {
+  display: block;
+  margin: 0 0 8px 0;
+  padding: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+
+.Signin-page .card .input1 {
+  display: block;
+  width: 491px;
+  height: 56px;
+  border-radius: 15px;
+  border: 1px solid #4ECDC4;
+  padding-left: 20px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #F1F3F4;
+}
+
+.Signin-page .card .input1:focus {
+  border: 1px solid #4ECDC4;
+  outline: none;
+}
+
+
+.Signin-page .p2 {
+  margin-left: 55px;
+  margin-top: 100px;
+  margin-bottom: 0;
+  font-size: 16px;
+  
+  display: block;
+}
+
+
+.Signin-page .check {
+  width: 491px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 38px;
+  margin-left: 50px;
+  font-size: 16px;
+}
+
+.Signin-page .check label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.Signin-page .check input[type="checkbox"] {
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: #4ECDC4;
+}
+
+.Signin-page .check span {
+  color: #4ECDC4;
+  cursor: pointer;
+}
+
+/* Sign in button */
+.Signin-page .btn {
+  width: 491px;
+  height: 56px;
+  border-radius: 15px;
+  border: 1px solid #4ECDC4;
+  background-color: #4ECDC4;
+  color: white;
+  margin-left: 55px;
+  margin-top: 32px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.Signin-page .btn:hover {
+  background-color: #4ECDC4;
+}
+
+.Signin-page .check2 {
+  display: flex;
+  align-items: center;
+  margin-left: 70px;
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+.Signin-page .check2 a {
+  text-decoration: none;
+  color: #4ECDC4;
+  margin-left: 4px;
+}
+
+.Signin-page .check2 a:hover {
+  text-decoration: none;
+  color: #4ECDC4;
+}

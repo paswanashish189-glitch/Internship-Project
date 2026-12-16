@@ -1,0 +1,18 @@
+
+
+.dashboard-header.MuiAppBar-root {
+  height: 65px;
+  background: #102b68;
+  box-shadow: none;
+}
+
+.dashboard-header .MuiToolbar-root {
+  min-height: 56px;
+  padding-left: 24px;
+}
+
+.header-title.MuiTypography-root {
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
